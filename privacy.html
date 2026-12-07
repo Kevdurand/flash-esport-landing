@@ -86,7 +86,7 @@
     </ol>
   </details>
   <article class="prose">
-    <p class="maj">Dernière mise à jour : 9 novembre 2026</p>
+    <p class="maj">Dernière mise à jour : 7 décembre 2026</p>
     <h2 id="section-1">1. Qui est responsable de vos données ?</h2>
 <p>Le responsable du traitement de vos données personnelles au sens du Règlement (UE) 2016/679 (« RGPD ») est :</p>
 <ul>
@@ -114,7 +114,7 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>Adresse e-mail</strong> (saisie par vous, ou celle de votre compte Google si vous créez votre compte avec Google)</td>
+<td><strong>Adresse e-mail</strong> (saisie par vous)</td>
 <td>Création et identification de votre compte, connexion, réinitialisation du mot de passe, communications indispensables au service (sécurité, modification des conditions)</td>
 <td>Exécution du contrat — art. 6.1.b</td>
 <td>Obligatoire pour créer un compte</td>
@@ -123,7 +123,7 @@
 <td><strong>Mot de passe</strong></td>
 <td>Sécurisation de l'accès à votre compte</td>
 <td>Exécution du contrat — art. 6.1.b</td>
-<td>Obligatoire pour un compte créé avec une adresse e-mail (aucun mot de passe pour un compte Google)</td>
+<td>Obligatoire pour créer un compte</td>
 </tr>
 <tr>
 <td><strong>Pseudo</strong></td>
@@ -162,6 +162,42 @@
 <td><strong>Facultatif</strong> : collecté uniquement si vous activez les notifications dans l'application et les autorisez sur votre téléphone. Réservé aux comptes avec adresse e-mail (aucun jeton n'est enregistré pour un compte invité)</td>
 </tr>
 <tr>
+<td><strong>Identifiant public du compte</strong> (de la forme #XXXXXXX, visible dans votre Profil)</td>
+<td>Vous désigner sans révéler votre adresse e-mail, notamment pour vous confier la gestion d'une page d'équipe</td>
+<td>Exécution du contrat — art. 6.1.b</td>
+<td>Attribué automatiquement à chaque compte avec adresse e-mail</td>
+</tr>
+<tr>
+<td><strong>Rôle du compte</strong> (membre, gestionnaire d'une équipe, modération) et équipe gérée</td>
+<td>Donner accès aux fonctions correspondantes</td>
+<td>Exécution du contrat — art. 6.1.b</td>
+<td>Uniquement si l'éditeur vous confie un rôle</td>
+</tr>
+<tr>
+<td><strong>Contenus déclarés par un gestionnaire d'équipe</strong> (nom de l'équipe, pseudonymes des joueurs, logo proposé, matchs, compétitions, scores) et identifiant public de leur auteur</td>
+<td>Publication dans l'application avec la mention « Déclaré », modération</td>
+<td>Exécution du contrat — art. 6.1.b</td>
+<td>Uniquement pour les gestionnaires d'une page d'équipe. Les joueurs sont désignés par leur pseudonyme, jamais par leur nom réel</td>
+</tr>
+<tr>
+<td><strong>Signalements</strong> (contenu visé, motif, texte facultatif, compte qui signale)</td>
+<td>Traiter les signalements et prévenir les abus (un signalement par compte et par contenu, nombre limité par jour)</td>
+<td>Intérêt légitime — art. 6.1.f (modérer les contenus publiés)</td>
+<td>Facultatif</td>
+</tr>
+<tr>
+<td><strong>Journal des actions</strong> de gestion et de modération (action, compte auteur, date)</td>
+<td>Sécurité, traçabilité des modifications, correction d'une erreur</td>
+<td>Intérêt légitime — art. 6.1.f</td>
+<td>Automatique pour les comptes ayant un rôle</td>
+</tr>
+<tr>
+<td><strong>Attestation d'intégrité de l'application</strong> (App Attest d'Apple, Play Integrity de Google)</td>
+<td>Vérifier que les demandes proviennent bien de l'application Strikzy authentique et protéger le service contre les abus</td>
+<td>Intérêt légitime — art. 6.1.f (assurer un service sûr)</td>
+<td>Automatique</td>
+</tr>
+<tr>
 <td><strong>Données techniques standard</strong> (logs de connexion : horodatage, adresse IP, identifiant de l'appareil, type d'appareil, version du système d'exploitation et de l'application)</td>
 <td>Sécurité du service, détection et prévention des abus, diagnostic des pannes, statistiques d'usage agrégées</td>
 <td>Intérêt légitime — art. 6.1.f (assurer un service sûr et fonctionnel)</td>
@@ -172,7 +208,7 @@
 <h3>Précisions importantes</h3>
 <ul>
 <li><strong>Le mot de passe n'est jamais stocké en clair.</strong> Il est traité et conservé exclusivement par <strong>Firebase Authentication</strong> (Google) sous forme chiffrée / hachée, au moyen d'algorithmes de hachage à sens unique. L'éditeur n'a <strong>à aucun moment</strong> accès à votre mot de passe en clair et ne peut pas le récupérer.</li>
-<li><strong>Mode invité :</strong> le choix « Continuer en invité » crée un compte anonyme Firebase, identifié par un identifiant technique, sans adresse e-mail ni mot de passe. Vous pouvez suivre des équipes ; elles sont liées à ce compte anonyme et sont perdues en cas de déconnexion ou de désinstallation de l'application. Créer un compte (adresse e-mail et mot de passe, ou compte Google) permet de les sauvegarder. Les notifications nécessitent un compte : elles ne sont pas disponibles en mode invité.</li>
+<li><strong>Mode invité :</strong> le choix « Continuer en invité » crée un compte anonyme Firebase, identifié par un identifiant technique, sans adresse e-mail ni mot de passe. Vous pouvez suivre des équipes ; elles sont liées à ce compte anonyme et sont perdues en cas de déconnexion ou de désinstallation de l'application. Créer un compte (adresse e-mail et mot de passe) permet de les sauvegarder. Les notifications nécessitent un compte : elles ne sont pas disponibles en mode invité.</li>
 <li><strong>Aucune donnée de paiement</strong> n'est collectée : l'application ne comporte aucune transaction financière.</li>
 <li><strong>Aucune donnée sensible</strong> au sens de l'article 9 du RGPD (santé, opinions politiques, religion, orientation sexuelle, etc.) n'est collectée. Il vous est demandé de ne pas en communiquer, notamment via votre photo de profil.</li>
 <li><strong>Aucune géolocalisation précise</strong> n'est collectée. L'adresse IP contenue dans les logs peut permettre une localisation approximative au niveau du pays, à des fins de sécurité uniquement.</li>
@@ -183,7 +219,7 @@
 <h2 id="section-5">5. Qui a accès à vos données (sous-traitants et destinataires) ?</h2>
 <p>Vos données sont accessibles à l'éditeur ainsi qu'aux prestataires techniques strictement nécessaires au fonctionnement du service, qui agissent en qualité de <strong>sous-traitants</strong> au sens de l'article 28 du RGPD, sur instruction de l'éditeur et sans droit d'usage propre.</p>
 <h3>5.1 Firebase / Google Cloud Platform (Google Ireland Limited / Google LLC)</h3>
-<p>Firebase assure l'<strong>authentification</strong> (Firebase Authentication), la <strong>base de données</strong> (Cloud Firestore), le <strong>stockage de fichiers</strong> (Cloud Storage for Firebase) l'exécution de <strong>fonctions côté serveur</strong> (Cloud Functions) et l'<strong>envoi des notifications</strong> (Firebase Cloud Messaging), c'est-à-dire l'hébergement et le traitement de l'ensemble des données de compte.</p>
+<p>Firebase assure l'<strong>authentification</strong> (Firebase Authentication), la <strong>base de données</strong> (Cloud Firestore), le <strong>stockage de fichiers</strong> (Cloud Storage for Firebase : photos de profil et logos proposés par les équipes), l'exécution de <strong>fonctions côté serveur</strong> (Cloud Functions) et l'<strong>envoi des notifications</strong> (Firebase Cloud Messaging), c'est-à-dire l'hébergement et le traitement de l'ensemble des données de compte.</p>
 <ul>
 <li>Le traitement est encadré par les <strong>Firebase Data Processing and Security Terms</strong> (conditions de sous-traitance de Google), qui intègrent les clauses contractuelles types de la Commission européenne.</li>
 <li>Hébergement : la base de données (Cloud Firestore) est hébergée dans la région <strong>europe-west9 (Paris, France)</strong>.</li>
@@ -199,6 +235,8 @@
 <h3>5.3 PandaScore</h3>
 <p>PandaScore est le fournisseur tiers des <strong>données esport</strong> affichées dans l'application (scores, matchs, équipes, calendriers, tournois).</p>
 <p><strong>Aucune donnée personnelle des utilisateurs de Strikzy n'est transmise à PandaScore.</strong> Le flux est strictement descendant : l'application récupère des données de compétition, elle n'en envoie aucune.</p>
+<h3>5.3 bis Vérification de l'intégrité de l'application</h3>
+<p>Pour protéger le service, l'application demande à <strong>App Attest</strong> (Apple) sur iPhone ou à <strong>Play Integrity</strong> (Google) sur Android une attestation technique confirmant qu'il s'agit bien de l'application Strikzy authentique. L'éditeur ne reçoit qu'un jeton de vérification ; aucune donnée de votre compte n'est transmise à ces services à cette fin.</p>
 <h3>5.4 Autres destinataires</h3>
 <p>Vos données peuvent être communiquées aux autorités administratives ou judiciaires <strong>uniquement</strong> lorsque la loi l'exige, sur réquisition régulière.</p>
 <p>Les plateformes de téléchargement (App Store d'Apple, Google Play de Google) collectent leurs propres données lors du téléchargement et des mises à jour de l'application, selon leurs propres politiques de confidentialité, sur lesquelles l'éditeur n'a aucun contrôle.</p>
@@ -226,6 +264,22 @@
 <tr>
 <td>Compte invité (identifiant technique anonyme et favoris associés)</td>
 <td>Suppression après <strong>3 ans</strong> sans connexion, comme les comptes (sans courriel de relance, faute d'adresse e-mail)</td>
+</tr>
+<tr>
+<td>Contenus déclarés par un gestionnaire d'équipe</td>
+<td>Tant que la page de l'équipe existe. Ils restent affichés après le retrait de la gestion ou la suppression du compte de leur auteur, sans lien avec son profil (CGU, article 5 bis)</td>
+</tr>
+<tr>
+<td>Signalements</td>
+<td><strong>1 an</strong> après leur traitement</td>
+</tr>
+<tr>
+<td>Journal des actions de gestion et de modération</td>
+<td><strong>3 ans</strong></td>
+</tr>
+<tr>
+<td>Trace d'un compte supprimé (identifiant interne et date de suppression, sans e-mail ni pseudo), qui empêche la recréation automatique du compte</td>
+<td><strong>12 mois</strong> après la suppression</td>
 </tr>
 <tr>
 <td>Logs techniques et de connexion</td>
@@ -280,8 +334,9 @@
 <h2 id="section-10">10. Mineurs</h2>
 <p>L'application est ouverte aux personnes âgées de <strong>15 ans et plus</strong>. Conformément à l'article 8 du RGPD et à l'article 45 de la loi Informatique et Libertés, un mineur de moins de 15 ans ne peut créer un compte qu'avec l'autorisation du ou des titulaires de l'autorité parentale, qui peuvent à tout moment demander la suppression du compte en écrivant à contact@strikzy.gg.</p>
 <p>Aucun traitement de données n'est spécifiquement destiné aux enfants et aucune publicité ciblée n'est diffusée.</p>
+<p>Les gestionnaires d'une page d'équipe s'engagent à n'indiquer que les pseudonymes des joueurs, jamais leur identité réelle (CGU, article 5 bis).</p>
 <h2 id="section-11">11. Propriété intellectuelle des contenus affichés — rappel</h2>
-<p>Les noms d'équipes, de joueurs, de tournois, de compétitions ainsi que leurs logos et visuels affichés dans l'application sont la <strong>propriété exclusive de leurs détenteurs respectifs</strong>. Strikzy n'est ni affiliée, ni sponsorisée, ni approuvée par ces équipes, organisateurs ou éditeurs. Les données et médias sont fournis à titre informatif via des sources tierces.</p>
+<p>Les noms d'équipes, de joueurs, de tournois, de compétitions ainsi que leurs logos et visuels affichés dans l'application sont la <strong>propriété exclusive de leurs détenteurs respectifs</strong>. Strikzy n'est ni affiliée, ni sponsorisée, ni approuvée par ces équipes, organisateurs ou éditeurs. Les données et médias sont fournis à titre informatif via des sources tierces ou, pour les contenus portant la mention « Déclaré », par les équipes elles-mêmes.</p>
 <p>Ces éléments ne constituent pas des données personnelles des utilisateurs et ne relèvent pas du présent traitement. Ce point est développé à l'article 6 des <a href="cgu.html">Conditions Générales d'Utilisation</a>, qui font partie intégrante de votre relation contractuelle avec l'éditeur.</p>
 <h2 id="section-12">12. Modification de la présente politique</h2>
 <p>La présente politique peut être modifiée pour tenir compte de l'évolution du service, de l'infrastructure technique ou du cadre légal. La date de dernière mise à jour figure en tête du document.</p>
