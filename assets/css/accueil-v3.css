@@ -71,7 +71,7 @@ background:#000;color:#fff;font-family:"Exo 2",system-ui,sans-serif;font-size:17
 .sk .obtenir-boite{position:absolute;right:-10px;top:68px;width:272px;padding:18px;display:grid;gap:14px;justify-items:center;text-align:center;font-weight:600;line-height:1.35;transform-origin:86% 0;animation:poser .38s var(--courbe)}
 .sk .obtenir-boite .qr{width:100%}
 @keyframes poser{from{opacity:0;transform:scale(.9) translateY(-8px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
-.sk .btn-mobile{display:none}
+.sk .btn-mobile{display:none}.sk .btn-page{min-height:44px}
 
 /* Installer */
 .sk .qr{display:block;background:#fff;border-radius:12px;padding:11px;width:140px;aspect-ratio:1;flex:none}
@@ -385,7 +385,7 @@ background:#000;color:#fff;font-family:"Exo 2",system-ui,sans-serif;font-size:17
 @media (max-width:1240px) and (min-width:1001px){.sk .nav a{padding:0 10px;font-size:15px}.sk .hero .qr{width:112px}.sk .fil button{font-size:13px}.sk .t-club .v-club{right:20px}}
 
 @media (max-width:1000px){
- .sk .nav,.sk .obtenir{display:none}
+ .sk .nav,.sk .obtenir{display:none}.sk .btn-page{margin-left:auto;padding-inline:18px}
  .sk .entete{top:max(8px,env(safe-area-inset-top));height:58px;margin-bottom:-58px}
  .sk .barre{height:58px;padding:0 8px 0 16px}.sk .barre::after{background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.03) 40%,rgba(255,255,255,.05)),rgba(10,8,8,.86)}.sk .quai.verre{background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.03) 40%,rgba(255,255,255,.05)),rgba(10,8,8,.88)}.sk .logo img{height:32px}
  .sk .btn-mobile{display:inline-flex;margin-left:auto;min-height:44px;padding-inline:18px}
