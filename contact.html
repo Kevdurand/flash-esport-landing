@@ -15,9 +15,8 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/exo2-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/tokens.css?v=20261110-2130">
-<link rel="stylesheet" href="assets/css/base.css?v=20261110-2130">
-<link rel="stylesheet" href="assets/css/pages.css?v=20261110-2130">
+<link rel="stylesheet" href="assets/css/accueil-v3.css?v=20261224-2">
+<link rel="stylesheet" href="assets/css/pages-v3.css?v=20261224-2">
 <!-- /gabarit:tete -->
 <title>Contact — Strikzy</title>
 <meta name="description" content="Une question, un bug ou une idée ? Écris à l'équipe Strikzy par e-mail, ou retrouve-nous sur Instagram et X.">
@@ -40,85 +39,32 @@
 <meta name="twitter:image" content="https://strikzy.gg/assets/img/og.jpg">
 <!-- /gabarit:partage -->
 </head>
-<body class="page">
-<!-- gabarit:entete -->
-<a class="lien-evitement" href="#contenu">Aller au contenu</a>
-<header class="entete">
-  <a class="logo" href="index.html" aria-label="Strikzy, accueil"><img class="logo-img" src="assets/img/logo-strikzy.svg" alt="" width="515" height="193" decoding="async"></a>
-  <nav class="nav" id="navigation" aria-label="Navigation principale">
-    <a href="index.html">Accueil</a>
-    <a href="faq.html">FAQ</a>
-    <a href="contact.html" aria-current="page">Contact</a>
-    <a href="telechargement.html" class="nav-mobile">Télécharger</a>
-    <span class="nav-reseaux"><a href="https://www.instagram.com/strikzy.gg/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://x.com/strikzy_gg" target="_blank" rel="noopener noreferrer">X</a></span>
-  </nav>
-  <div class="entete-actions">
-    <a class="btn btn-rouge btn-compact" href="telechargement.html">Télécharger</a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu"><span></span><span></span></button>
-  </div>
-</header>
-<!-- /gabarit:entete -->
+<body>
+<div class="sk page" id="haut">
+<div class="lumiere" aria-hidden="true"><i class="faisceau f1"></i><i class="faisceau f2"></i><i class="faisceau f3"></i><i class="halo"></i><i class="lame"><b></b></i><i class="grain"></i></div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete"><div class="barre verre">
+<a class="logo" href="index.html" aria-label="Strikzy, accueil"><img src="assets/img/logo-strikzy.svg" alt="" width="107" height="40"></a>
+<nav class="nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="faq.html">FAQ</a><a href="contact.html" aria-current=page>Contact</a><i class="nav-lame" aria-hidden="true"></i></nav>
+<a class="btn btn-page" href="telechargement.html">Télécharger</a>
+</div></header>
 <main id="contenu">
-<section class="page-tete">
-  <div class="conteneur">
-    <p class="surtitre">Contact</p>
-    <h1 class="titre titre-xl">Écris-nous, <span class="rouge">on te lit.</span></h1>
-    <p class="chapo">Une question, un bug, une idée ou une demande sur tes données : un e-mail suffit.</p>
-  </div>
-</section>
-<section class="page-corps">
-  <div class="conteneur contact-bloc">
-    <div class="carte apparait">
-      <h2 class="surtitre">Par e-mail</h2>
-      <a class="contact-mail" href="mailto:contact@strikzy.gg">contact@strikzy.gg</a>
-      <p>Pour un bug, précise ton modèle de téléphone et ce que tu faisais au moment du problème.</p>
-      <a class="btn btn-rouge" href="mailto:contact@strikzy.gg">Écrire un e-mail</a>
-    </div>
-    <div class="carte apparait">
-      <h2 class="surtitre">Sur les réseaux</h2>
-      <ul class="reseaux">
-        <li><a href="https://www.instagram.com/strikzy.gg/" target="_blank" rel="noopener noreferrer"><b>Instagram</b> @strikzy.gg</a></li>
-        <li><a href="https://x.com/strikzy_gg" target="_blank" rel="noopener noreferrer"><b>X</b> @strikzy_gg</a></li>
-      </ul>
-    </div>
-    <div class="carte apparait" id="faq">
-      <h2 class="surtitre">Questions fréquentes</h2>
-      <p>Jeux couverts, compte, suppression de compte, données : la réponse est peut-être déjà dans la FAQ.</p>
-      <a class="btn btn-verre" href="faq.html">Voir la FAQ</a>
-    </div>
-  </div>
-</section>
+<div class="large p-tete"><h1>Écris-nous, on te lit</h1><p class="texte">Une question, un bug, une idée ou une demande sur tes données : un e-mail suffit.</p></div>
+<div class="large p-corps"><div class="c-grille">
+<section class="carte-p verre c-7"><h2>Par e-mail</h2><a class="c-mail" href="mailto:contact@strikzy.gg">contact@strikzy.gg</a><p>Pour un bug, précise ton modèle de téléphone et ce que tu faisais au moment du problème.</p><a class="btn" href="mailto:contact@strikzy.gg">Écrire un e-mail</a></section>
+<section class="carte-p verre c-5"><h2>Sur les réseaux</h2><ul class="c-res"><li><a href="https://www.instagram.com/strikzy.gg/" target="_blank" rel="noopener noreferrer">Instagram<span>@strikzy.gg</span></a></li><li><a href="https://www.tiktok.com/@strikzy_gg" target="_blank" rel="noopener noreferrer">TikTok<span>@strikzy_gg</span></a></li><li><a href="https://www.youtube.com/@strikzy_gg" target="_blank" rel="noopener noreferrer">YouTube<span>@strikzy_gg</span></a></li><li><a href="https://x.com/strikzy_gg" target="_blank" rel="noopener noreferrer">X<span>@strikzy_gg</span></a></li></ul></section>
+<section class="carte-p verre c-7" id="equipe"><h2>Demander la page de ton équipe</h2><p>Envoie-nous le nom de ton équipe, son jeu et un lien vers ses réseaux. Une fois la page créée, c'est toi qui la gères, selon les <a class="lien" href="conditions-equipes.html">conditions pour les équipes</a>.</p><a class="btn" href="mailto:contact@strikzy.gg?subject=Page%20de%20mon%20%C3%A9quipe">Demander sa page</a></section>
+<section class="carte-p verre c-5" id="faq"><h2>Questions fréquentes</h2><p>Jeux couverts, compte, suppression de compte, données : la réponse est peut-être déjà dans la FAQ.</p><a class="btn" href="faq.html">Voir la FAQ</a></section>
+</div></div>
 </main>
-<!-- gabarit:pied -->
-<footer class="pied">
-  <div class="pied-grille">
-    <div class="pied-marque">
-      <a class="logo" href="index.html" aria-label="Strikzy, accueil"><img class="logo-img" src="assets/img/logo-strikzy.svg" alt="" width="515" height="193" decoding="async"></a>
-      <p>Tous tes matchs esport en direct.</p>
-    </div>
-    <nav aria-label="Pied de page">
-      <ul class="pied-liens">
-        <li><a href="telechargement.html">Téléchargement</a></li>
-        <li><a href="privacy.html">Confidentialité</a></li>
-        <li><a href="faq.html">FAQ</a></li>
-        <li><a href="cgu.html">CGU</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
-        <li><a href="mentions-legales.html">Mentions légales</a></li>
-      </ul>
-    </nav>
-    <ul class="reseaux">
-        <li><a href="https://www.instagram.com/strikzy.gg/" target="_blank" rel="noopener noreferrer"><b>Instagram</b> @strikzy.gg</a></li>
-        <li><a href="https://x.com/strikzy_gg" target="_blank" rel="noopener noreferrer"><b>X</b> @strikzy_gg</a></li>
-    </ul>
-  </div>
-  <div class="pied-bas">
-    <p>Strikzy est une app indépendante, non affiliée aux équipes, organisateurs et éditeurs cités. Noms et logos appartiennent à leurs détenteurs respectifs.</p>
-    <p>© 2026 Strikzy · Strikzy s'appelait auparavant Flash eSport.</p>
-  </div>
-</footer>
-<!-- /gabarit:pied -->
-<!-- gabarit:scripts -->
-<script src="assets/js/site.js?v=20261110-2130" defer></script>
-<!-- /gabarit:scripts -->
+<footer class="pied"><div class="large">
+<div class="pied-haut"><ul><li><a href="telechargement.html">Téléchargement</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html" aria-current="page">Contact</a></li><li><a href="privacy.html">Confidentialité</a></li><li><a href="cgu.html">CGU</a></li><li><a href="mentions-legales.html">Mentions légales</a></li></ul>
+<ul><li><a href="https://www.instagram.com/strikzy.gg/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.tiktok.com/@strikzy_gg" target="_blank" rel="noopener noreferrer">TikTok</a></li><li><a href="https://www.youtube.com/@strikzy_gg" target="_blank" rel="noopener noreferrer">YouTube</a></li><li><a href="https://x.com/strikzy_gg" target="_blank" rel="noopener noreferrer">X</a></li></ul></div>
+<p>Strikzy est une app indépendante, non affiliée aux équipes, organisateurs et éditeurs cités. Noms et logos appartiennent à leurs détenteurs respectifs. Source des données : PandaScore.</p>
+<p>© 2026 Strikzy. Strikzy s'appelait auparavant Flash eSport.</p>
+</div></footer>
+<a class="remonter" href="#haut" aria-label="Revenir en haut de la page"><svg viewBox="0 0 56 56" aria-hidden="true" focusable="false"><circle cx="28" cy="28" r="26"/><circle class="tourne" pathLength="1" cx="28" cy="28" r="26"/><path d="M28 38V19M20 27l8-8 8 8"/></svg></a>
+</div>
+<script src="assets/js/pages-v3.js?v=20261224-2" defer></script>
 </body>
 </html>

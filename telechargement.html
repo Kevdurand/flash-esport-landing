@@ -15,19 +15,18 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/exo2-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/tokens.css?v=20261110-2130">
-<link rel="stylesheet" href="assets/css/base.css?v=20261110-2130">
-<link rel="stylesheet" href="assets/css/pages.css?v=20261110-2130">
+<link rel="stylesheet" href="assets/css/accueil-v3.css?v=20261224-2">
+<link rel="stylesheet" href="assets/css/pages-v3.css?v=20261224-2">
 <!-- /gabarit:tete -->
 <title>Téléchargement — Strikzy</title>
-<meta name="description" content="Télécharger Strikzy, l'app gratuite pour suivre tous tes matchs esport en direct : disponible sur iPhone (App Store), bientôt sur Android (Google Play).">
+<meta name="description" content="Télécharger Strikzy, l'app gratuite pour suivre tous tes matchs esport en direct : disponible sur iPhone (App Store) et en test sur Android.">
 <!-- gabarit:partage -->
 <link rel="canonical" href="https://strikzy.gg/telechargement.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Strikzy">
 <meta property="og:title" content="Téléchargement — Strikzy">
-<meta property="og:description" content="Télécharger Strikzy, l'app gratuite pour suivre tous tes matchs esport en direct : disponible sur iPhone (App Store), bientôt sur Android (Google Play).">
+<meta property="og:description" content="Télécharger Strikzy, l'app gratuite pour suivre tous tes matchs esport en direct : disponible sur iPhone (App Store) et en test sur Android.">
 <meta property="og:url" content="https://strikzy.gg/telechargement.html">
 <meta property="og:image" content="https://strikzy.gg/assets/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -36,94 +35,37 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@strikzy_gg">
 <meta name="twitter:title" content="Téléchargement — Strikzy">
-<meta name="twitter:description" content="Télécharger Strikzy, l'app gratuite pour suivre tous tes matchs esport en direct : disponible sur iPhone (App Store), bientôt sur Android (Google Play).">
+<meta name="twitter:description" content="Télécharger Strikzy, l'app gratuite pour suivre tous tes matchs esport en direct : disponible sur iPhone (App Store) et en test sur Android.">
 <meta name="twitter:image" content="https://strikzy.gg/assets/img/og.jpg">
 <!-- /gabarit:partage -->
 </head>
-<body class="page">
-<!-- gabarit:entete -->
-<a class="lien-evitement" href="#contenu">Aller au contenu</a>
-<header class="entete">
-  <a class="logo" href="index.html" aria-label="Strikzy, accueil"><img class="logo-img" src="assets/img/logo-strikzy.svg" alt="" width="515" height="193" decoding="async"></a>
-  <nav class="nav" id="navigation" aria-label="Navigation principale">
-    <a href="index.html">Accueil</a>
-    <a href="faq.html">FAQ</a>
-    <a href="contact.html">Contact</a>
-    <a href="telechargement.html" class="nav-mobile" aria-current="page">Télécharger</a>
-    <span class="nav-reseaux"><a href="https://www.instagram.com/strikzy.gg/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://x.com/strikzy_gg" target="_blank" rel="noopener noreferrer">X</a></span>
-  </nav>
-  <div class="entete-actions">
-    <a class="btn btn-rouge btn-compact" href="telechargement.html">Télécharger</a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Ouvrir le menu"><span></span><span></span></button>
-  </div>
-</header>
-<!-- /gabarit:entete -->
+<body>
+<div class="sk page" id="haut">
+<div class="lumiere" aria-hidden="true"><i class="faisceau f1"></i><i class="faisceau f2"></i><i class="faisceau f3"></i><i class="halo"></i><i class="lame"><b></b></i><i class="grain"></i></div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header class="entete"><div class="barre verre">
+<a class="logo" href="index.html" aria-label="Strikzy, accueil"><img src="assets/img/logo-strikzy.svg" alt="" width="107" height="40"></a>
+<nav class="nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><i class="nav-lame" aria-hidden="true"></i></nav>
+<a class="btn btn-page" href="telechargement.html">Télécharger</a>
+</div></header>
 <main id="contenu">
-<section class="page-tete">
-  <div class="conteneur page-tete-duo">
-    <div>
-      <p class="surtitre">Téléchargement</p>
-      <h1 class="titre titre-xl">Télécharge<br><span class="rouge">l'app.</span></h1>
-      <p class="chapo">Strikzy est disponible sur iPhone. Sur Android, l'app est en test : <span class="insecable">deviens testeur</span> pour l'essayer avant tout le monde.</p>
-      <ul class="badges stores-page">
-        <li class="badge est-actif" data-store="app-store">
-          <a class="badge-lien" href="https://apps.apple.com/fr/app/id6800447821" target="_blank" rel="noopener noreferrer" data-store-url="https://apps.apple.com/fr/app/id6800447821"><img src="assets/img/badges/app-store-fr.svg" alt="Télécharger dans l'App Store" width="127" height="40"></a>
-        </li>
-        <li class="badge badge-bientot" data-store="google-play"><a class="badge-texte badge-testeur" href="#android">En test sur Android : deviens testeur</a></li>
-      </ul>
-      <!-- App Store en ligne depuis le 04/11/2026. Android : bouton « En test sur Android : deviens testeur » vers la marche à suivre ci-dessous (#android ; test fermé, pas de badge Google Play avant la sortie).
-           À la sortie Android : remettre le badge Google Play (assets/img/badges/google-play-fr.png) et LIENS_STORES["google-play"] dans assets/js/site.js.
-           App Store   : https://apps.apple.com/fr/app/id6800447821
-           Google Play : https://play.google.com/store/apps/details?id=com.flashesport.mobile -->
-      <ul class="reseaux stores-page">
-        <li><a href="https://www.instagram.com/strikzy.gg/" target="_blank" rel="noopener noreferrer"><b>Instagram</b> @strikzy.gg</a></li>
-        <li><a href="https://x.com/strikzy_gg" target="_blank" rel="noopener noreferrer"><b>X</b> @strikzy_gg</a></li>
-      </ul>
-      <section class="testeur" id="android" aria-labelledby="testeur-titre">
-        <h2 class="titre testeur-titre" id="testeur-titre">Deviens testeur <span class="rouge">Android</span></h2>
-        <p>Depuis ton téléphone Android, avec ton compte Gmail :</p>
-        <ol class="testeur-etapes">
-          <li><span class="testeur-num">1</span><span>Rejoins le <a class="lien" href="https://groups.google.com/g/strikzy-testeurs" target="_blank" rel="noopener noreferrer">groupe des testeurs Strikzy</a>.</span></li>
-          <li><span class="testeur-num">2</span><span>Appuie sur « Devenir testeur » sur <a class="lien" href="https://play.google.com/apps/testing/com.flashesport.mobile" target="_blank" rel="noopener noreferrer">la page de test</a>.</span></li>
-          <li><span class="testeur-num">3</span><span>Installe l'app depuis <a class="lien" href="https://play.google.com/store/apps/details?id=com.flashesport.mobile" target="_blank" rel="noopener noreferrer">Google Play</a>, en bêta privée.</span></li>
-        </ol>
-      </section>
-      <p class="note">Gratuite.</p>
-    </div>
-    <div class="visuel-fixe"><img src="assets/img/z-poster.webp" alt="" width="960" height="1200" decoding="async"></div>
-  </div>
-</section>
+<div class="large t-duo"><div class="t-col">
+<h1>Télécharge Strikzy</h1>
+<p class="texte">L'app est disponible sur iPhone, gratuitement. Sur Android, elle est en test : deviens testeur pour l'essayer avant tout le monde.</p>
+<div class="prendre verre"><span class="qr"><img src="assets/accueil/qr.svg" alt="Code à scanner pour ouvrir cette page sur ton téléphone" width="290" height="290"></span><div class="prendre-txt"><p class="par-scan">Scanne pour ouvrir cette page sur ton téléphone</p><div class="badges"><a class="b-ios" href="https://apps.apple.com/fr/app/id6800447821" target="_blank" rel="noopener noreferrer"><img src="assets/img/badges/app-store-fr.svg" alt="Télécharger dans l'App Store" width="152" height="48"></a></div></div></div>
+<section class="testeur verre" id="android" aria-labelledby="testeur-titre"><h2 id="testeur-titre">Deviens testeur Android</h2>
+<p>Depuis ton téléphone Android, avec ton compte Gmail :</p>
+<ol class="etapes-t"><li><span>Rejoins le <a class="lien" href="https://groups.google.com/g/strikzy-testeurs" target="_blank" rel="noopener noreferrer">groupe des testeurs Strikzy</a>.</span></li><li><span>Appuie sur « Devenir testeur » sur <a class="lien" href="https://play.google.com/apps/testing/com.flashesport.mobile" target="_blank" rel="noopener noreferrer">la page de test</a>.</span></li><li><span>Installe l'app depuis <a class="lien" href="https://play.google.com/store/apps/details?id=com.flashesport.mobile" target="_blank" rel="noopener noreferrer">Google Play</a>, en bêta privée.</span></li></ol></section>
+</div><div class="t-tel" aria-hidden="true"><div class="tel "><span class="boutons" aria-hidden="true"></span><div class="dalle"><div class="ec e-accueil"><i class="e-scene"></i><div class="e-corps"><div class="t-sec"><b>MES ÉQUIPES</b><u>4</u><span>GÉRER ›</span></div><img class="e-equipes" src="assets/accueil/mes-equipes.webp" alt="" width="1102" height="389"><div class="t-sec"><b>PROCHAIN MATCH</b></div><div class="carte c-avenir"><i class="fl fl1"><img src="assets/accueil/l-blg.webp" alt="" decoding="async"></i><i class="fl fl2"><img src="assets/accueil/l-t1.webp" alt="" decoding="async"></i><i class="respire"></i><div class="c-tete"><span class="badge">LOL</span><span class="comp">Worlds · Playoffs</span><span class="pastille">AUJOURD’HUI</span><span class="clo"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.58 4.08 6.15 2.65C3.75 4.48 2.17 7.3 2.03 10.5h2c.15-2.65 1.510-4.970 3.550-6.420zm12.390 6.420h2c-.15-3.200-1.730-6.020-4.120-7.850l-1.420 1.430c2.020 1.450 3.390 3.770 3.540 6.420zM18 11c0-3.070-1.640-5.640-4.500-6.320V4c0-.83-.67-1.500-1.500-1.500s-1.500.67-1.500 1.500v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2v-5zm-6 11c1.100 0 2-.9 2-2h-4c0 1.100.9 2 2 2z"/></svg></span></div><div class="c-duel"><span class="eq"><span class="carre"><img src="assets/accueil/l-blg.webp" alt="" decoding="async"></span><b>Bilibili</b></span><span class="centre"><span class="heure-m">23:10</span><small>BO5</small></span><span class="eq eq2"><span class="carre"><img src="assets/accueil/l-t1.webp" alt="" decoding="async"></span><b>T1</b></span></div><div class="rebours"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.520 22 12S17.520 2 11.990 2zM12 20c-4.420 0-8-3.580-8-8s3.580-8 8-8 8 3.580 8 8-3.580 8-8 8zm.5-13H11v6l5.250 3.150.75-1.230-4.500-2.670z"/></svg><span>Début dans</span><b>2 h 15</b></div><i class="balayage"></i></div><div class="t-sec"><b>MES RÉSULTATS</b></div><div class="res"><span class="r-g"><b>6 nov.</b><i class="v">V</i></span><span class="r-m"><small>LOL · Worlds</small><span class=""><q><img src="assets/accueil/l-t1.webp" alt="" decoding="async"></q>T1<b>3</b></span><span class="perdu"><q><img src="assets/accueil/l-kc.webp" alt="" decoding="async"></q>KCORP<b>1</b></span></span></div></div><div class="e-jeux"><b>COUNTER-STRIKE 2</b><b>LEAGUE OF LEGENDS</b><b>VALORANT</b></div><div class="e-nav"><span class="e-pil"><i><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></i><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zM9 14H7v-2h2v2zm4 0h-2v-2h2v2zm4 0h-2v-2h2v2zm-8 4H7v-2h2v2zm4 0h-2v-2h2v2zm4 0h-2v-2h2v2z"/></svg><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></span><span class="e-loupe"><svg class="ic " viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg></span></div></div><span class="etat" aria-hidden="true"><b class="horloge">20:55</b><svg viewBox="0 0 74 14" focusable="false"><g fill="#fff"><rect x="0" y="9" width="3.2" height="4" rx="1"/><rect x="4.8" y="6.6" width="3.2" height="6.4" rx="1"/><rect x="9.6" y="3.8" width="3.2" height="9.2" rx="1"/><rect x="14.4" y="1" width="3.2" height="12" rx="1"/><path d="M31 3.2c2.6 0 5 1 6.8 2.7l1.2-1.3A11.6 11.6 0 0 0 31 1.4c-3.100 0-5.900 1.200-8 3.200l1.200 1.300A9.800 9.800 0 0 1 31 3.200zm0 4c1.600 0 3 .6 4.100 1.600l1.200-1.300A7.700 7.700 0 0 0 31 5.400c-2 0-3.900.800-5.300 2.100l1.200 1.300A6 6 0 0 1 31 7.200zm2.400 3.300L31 13l-2.400-2.500a3.500 3.500 0 0 1 4.800 0z"/><rect x="47.500" y="2.500" width="19" height="9" rx="2.200"/></g><rect x="45.600" y=".6" width="22.800" height="12.800" rx="4" fill="none" stroke="#fff" stroke-opacity=".45"/><path d="M70 5v4c.900-.300 1.500-1.100 1.500-2S70.900 5.300 70 5z" fill="#fff" fill-opacity=".5"/></svg></span><span class="ile" aria-hidden="true"></span><span class="reflet" aria-hidden="true"></span></div></div></div></div>
 </main>
-<!-- gabarit:pied -->
-<footer class="pied">
-  <div class="pied-grille">
-    <div class="pied-marque">
-      <a class="logo" href="index.html" aria-label="Strikzy, accueil"><img class="logo-img" src="assets/img/logo-strikzy.svg" alt="" width="515" height="193" decoding="async"></a>
-      <p>Tous tes matchs esport en direct.</p>
-    </div>
-    <nav aria-label="Pied de page">
-      <ul class="pied-liens">
-        <li><a href="telechargement.html" aria-current="page">Téléchargement</a></li>
-        <li><a href="privacy.html">Confidentialité</a></li>
-        <li><a href="faq.html">FAQ</a></li>
-        <li><a href="cgu.html">CGU</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="mentions-legales.html">Mentions légales</a></li>
-      </ul>
-    </nav>
-    <ul class="reseaux">
-        <li><a href="https://www.instagram.com/strikzy.gg/" target="_blank" rel="noopener noreferrer"><b>Instagram</b> @strikzy.gg</a></li>
-        <li><a href="https://x.com/strikzy_gg" target="_blank" rel="noopener noreferrer"><b>X</b> @strikzy_gg</a></li>
-    </ul>
-  </div>
-  <div class="pied-bas">
-    <p>Strikzy est une app indépendante, non affiliée aux équipes, organisateurs et éditeurs cités. Noms et logos appartiennent à leurs détenteurs respectifs.</p>
-    <p>© 2026 Strikzy · Strikzy s'appelait auparavant Flash eSport.</p>
-  </div>
-</footer>
-<!-- /gabarit:pied -->
-<!-- gabarit:scripts -->
-<script src="assets/js/site.js?v=20261110-2130" defer></script>
-<!-- /gabarit:scripts -->
+<footer class="pied"><div class="large">
+<div class="pied-haut"><ul><li><a href="telechargement.html" aria-current="page">Téléchargement</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Confidentialité</a></li><li><a href="cgu.html">CGU</a></li><li><a href="mentions-legales.html">Mentions légales</a></li></ul>
+<ul><li><a href="https://www.instagram.com/strikzy.gg/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://www.tiktok.com/@strikzy_gg" target="_blank" rel="noopener noreferrer">TikTok</a></li><li><a href="https://www.youtube.com/@strikzy_gg" target="_blank" rel="noopener noreferrer">YouTube</a></li><li><a href="https://x.com/strikzy_gg" target="_blank" rel="noopener noreferrer">X</a></li></ul></div>
+<p>Strikzy est une app indépendante, non affiliée aux équipes, organisateurs et éditeurs cités. Noms et logos appartiennent à leurs détenteurs respectifs. Source des données : PandaScore.</p>
+<p>© 2026 Strikzy. Strikzy s'appelait auparavant Flash eSport.</p>
+</div></footer>
+<a class="remonter" href="#haut" aria-label="Revenir en haut de la page"><svg viewBox="0 0 56 56" aria-hidden="true" focusable="false"><circle cx="28" cy="28" r="26"/><circle class="tourne" pathLength="1" cx="28" cy="28" r="26"/><path d="M28 38V19M20 27l8-8 8 8"/></svg></a>
+</div>
+<script src="assets/js/pages-v3.js?v=20261224-2" defer></script>
 </body>
 </html>
