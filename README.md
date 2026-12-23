@@ -6,7 +6,7 @@ Site statique (HTML, CSS, JavaScript en modules ES natifs), sans framework, sans
 Hébergé sur GitHub Pages, domaine `strikzy.gg`.
 
 ## Pages
-- `index.html` — accueil : le Z tranché du logo en verre rouge (WebGL, Three.js r160 hébergé dans le repo) piloté par le scroll, 5 chapitres
+- `index.html` — accueil (refonte du 24/12/2026) : `assets/css/accueil-v3.css`, `assets/js/accueil-v3.js`, images dans `assets/accueil/`, sans bibliothèque. L'ancien accueil 3D est dans l'historique Git (commit 0a556b9) ; ses fichiers restent dans `assets/` pour les autres pages et un retour en arrière
 - `telechargement.html` — téléchargement
 - `faq.html` — questions fréquentes
 - `contact.html` — contact (sert d'URL d'assistance App Store)
@@ -32,7 +32,7 @@ Hébergé sur GitHub Pages, domaine `strikzy.gg`.
 
 ## Activer les boutons des stores
 App Store : en ligne depuis le 04/11/2026 (https://apps.apple.com/fr/app/id6800447821), badge écrit en dur dans `index.html` et `telechargement.html`.
-Google Play : renseigner son adresse dans `LIENS_STORES` (`assets/js/site.js`), puis retirer sa mention « Bientôt disponible » et mettre à jour la FAQ, la page Téléchargement et `operatingSystem` dans les données structurées de l'accueil.
+Google Play, accueil : remplacer les deux liens « Android : deviens testeur » par le badge `assets/img/badges/google-play-fr.png` vers la fiche. Autres pages : renseigner son adresse dans `LIENS_STORES` (`assets/js/site.js`), puis retirer sa mention « Bientôt disponible » et mettre à jour la FAQ, la page Téléchargement et `operatingSystem` dans les données structurées de l'accueil.
 
 ## Ne pas supprimer
 - `CNAME` : relie le dépôt au domaine strikzy.gg
