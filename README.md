@@ -33,7 +33,7 @@ Hébergé sur GitHub Pages, domaine `strikzy.gg`.
 
 ## Activer les boutons des stores
 App Store : en ligne depuis le 04/11/2026 (https://apps.apple.com/fr/app/id6800447821), badge écrit en dur dans `index.html` et `telechargement.html`.
-Google Play : sur l'accueil, remplacer les deux liens « Android : deviens testeur » par le badge `assets/img/badges/google-play-fr.png` vers la fiche ; même chose sur `telechargement.html`, puis mettre à jour la FAQ. (Ancienne méthode, avant le 24/12 : renseigner son adresse dans `LIENS_STORES` (`assets/js/site.js`), puis retirer sa mention « Bientôt disponible » et mettre à jour la FAQ, la page Téléchargement et `operatingSystem` dans les données structurées de l'accueil.)
+Google Play : en ligne depuis le 27/12/2026 (https://play.google.com/store/apps/details?id=com.flashesport.mobile), badge écrit en dur dans `index.html` et `telechargement.html` (`assets/img/badges/google-play-fr.png`, marge vide recadrée en CSS). `telechargement.html#android` reste une ancre valable : elle a servi au recrutement des testeurs.
 
 ## Ne pas supprimer
 - `CNAME` : relie le dépôt au domaine strikzy.gg
