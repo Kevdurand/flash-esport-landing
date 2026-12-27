@@ -13,13 +13,12 @@
 .sk .t-duo{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,6vw,110px);align-items:start;padding-bottom:clamp(64px,7vw,110px)}
 .sk .t-col{display:grid;gap:26px;justify-items:start}
 .sk .t-tel{--l:min(340px,27vw);position:sticky;top:104px;transform:rotate(3deg);transition:transform .8s var(--courbe)}.sk .t-tel:hover{transform:none}.sk .t-tel .tel{--l:inherit}
-.sk .testeur{width:100%;max-width:640px;border-radius:24px;padding:clamp(22px,2.4vw,34px);display:grid;gap:16px}
-.sk .testeur h2,.sk .carte-p h2{font-size:clamp(28px,2.9vw,42px)}
-.sk .testeur p,.sk .carte-p p{color:var(--doux)}
-.sk .etapes-t{list-style:none;margin:0;padding:0;display:grid;gap:4px;counter-reset:e}
-.sk .etapes-t li{display:flex;align-items:center;gap:16px;min-height:52px;counter-increment:e}
-.sk .etapes-t li::before{content:counter(e);flex:none;width:36px;height:36px;display:grid;place-items:center;border-radius:8px;background:rgba(255,0,0,.188);box-shadow:inset 0 0 0 1px rgba(255,0,0,.35);font:400 19px/1 var(--titre)}
-.sk.page[data-appareil=android] .testeur{order:-1}.sk.page[data-appareil=android] .t-col h1{order:-3}.sk.page[data-appareil=android] .t-col>.texte{order:-2}
+.sk .infos-t{width:100%;max-width:640px;border-radius:24px;padding:clamp(22px,2.4vw,34px);display:grid;gap:14px;scroll-margin-top:100px}
+.sk .infos-t h2,.sk .carte-p h2{font-size:clamp(28px,2.9vw,42px)}
+.sk .carte-p p{color:var(--doux)}
+.sk .infos-t dl{margin:0;display:grid}
+.sk .infos-t dl div{display:grid;grid-template-columns:clamp(76px,21vw,120px) minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--trait)}.sk .infos-t dl div:first-child{border-top:0}.sk .infos-t dl div:last-child{padding-bottom:0}
+.sk .infos-t dt{font-weight:700}.sk .infos-t dd{margin:0;color:var(--doux)}
 
 /* FAQ */
 .sk .f-duo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:start;padding-bottom:clamp(72px,8vw,128px)}
